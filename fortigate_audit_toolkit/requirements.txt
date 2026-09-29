@@ -1,0 +1,12 @@
+# The fortigate_audit engine's static-analysis core (parser.py, rules*.py,
+# services.py, targets.py, engine.py) has ZERO third-party dependencies --
+# standard library only.
+#
+# active_scan.py also has zero third-party dependencies (socket/ssl/subprocess).
+#
+# cve_matcher.py's curated database lookup has zero dependencies; the
+# optional live NVD lookup uses urllib from the standard library only.
+#
+# Everything below is required ONLY to run the Streamlit dashboard (app.py).
+streamlit>=1.30
+pandas>=2.0
